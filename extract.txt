@@ -1,0 +1,37 @@
+
+CHART EXTRACTION RECORD
+
+Assignment: ae8faf0d0f7070ea52f8d50d
+
+Source:
+Interactive Daily Revenue chart.
+
+Extraction method:
+1. Open the authenticated assignment page in a browser.
+2. Wait for the interactive revenue chart to load.
+3. Select each date code from D01 to D12.
+4. Read the exact USD revenue displayed beneath the chart.
+5. Record the values as whole-dollar integers.
+6. Map each revenue value to its corresponding date code.
+7. Validate that all 12 date codes are present.
+8. Generate report.json using the required JSON structure.
+
+Extracted values:
+D01: 55576
+D02: 27052
+D03: 45275
+D04: 78744
+D05: 43731
+D06: 56917
+D07: 96212
+D08: 22380
+D09: 92864
+D10: 53617
+D11: 70508
+D12: 59036
+
+Output:
+report.json
+
+All values were read from the exact-value fields
+of the interactive chart.
